@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+logs_salud.csv
+reporte_uptime.md

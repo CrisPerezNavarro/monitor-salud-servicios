@@ -1,0 +1,5 @@
+[
+  { "nombre": "Projeects Web", "url": "https://projeects.com" },
+  { "nombre": "GitHub API", "url": "https://api.github.com" },
+  { "nombre": "Simulacion Error 404", "url": "https://httpbin.org/status/404" }
+]
